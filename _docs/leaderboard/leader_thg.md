@@ -44,10 +44,11 @@ The **bold** method name indicates that the implementation is **official** (by t
 
 | Rank  | Method | Test MRR | Validation MRR | Contact | References | Date 
 |:----:|:-----:|:------:|:-----:|:-----:|:-----:|-----:|
-|  1  |  **TGN(edge type)**  |  0.729 ± 0.009   | 0.767 ± 0.005 |[TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://arxiv.org/abs/2006.10637), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
-|  2  |  **TGN**  | 0.649 ± 0.097   | 0.598 ± 0.086 |[TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://arxiv.org/abs/2006.10637), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
-|  3  |  **EdgeBank(unlimited)**  |  0.617 | 0.612 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
-|  4 |  **Recurrency Baseline(default)**  | 0.561 | 0.552 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://arxiv.org/abs/2404.16726), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
+|  1  |  **ClockRace (Hypersleep) [per-timestamp]**  | 0.816 ± 0.001 | 0.817 ± 0.001 |[Tero Keski-Valkama (Hypersleep)](mailto:tero.keski-valkama@hypersleep.ai) | [Paper](https://arxiv.org/abs/2611.35910), [Code](https://github.com/Hypersleep-ai/clockrace-tgb) | December 16th, 2026 |
+|  2  |  **TGN(edge type)**  |  0.729 ± 0.009   | 0.767 ± 0.005 |[TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://arxiv.org/abs/2006.10637), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
+|  3  |  **TGN**  | 0.649 ± 0.097   | 0.598 ± 0.086 |[TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://arxiv.org/abs/2006.10637), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
+|  4  |  **EdgeBank(unlimited)**  |  0.617 | 0.612 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
+|  5 |  **Recurrency Baseline(default)**  | 0.561 | 0.552 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://arxiv.org/abs/2404.16726), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
 |  6  |  **EdgeBank(tw)**  |  0.534 | 0.534 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
 
 
@@ -63,8 +64,11 @@ The **bold** method name indicates that the implementation is **official** (by t
 
 | Rank  | Method | Test MRR | Validation MRR | Contact | References | Date 
 |:----:|:-----:|:------:|:-----:|:-----:|:-----:|-----:|
-|  1  |  **EdgeBank(unlimited)**  |   0.413 | 0.403 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
-|  2  |  **EdgeBank(tw)**  |  0.374 | 0.355 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
+
+|  1 |  **RepoPulse-THG**  | 0.864 ± 0.001 | 0.776 ± 0.001 |[Arnav Singh (Independent researcher)](mailto:urs.arnavsingh@gmail.com) | [Paper](https://github.com/Arnav66692/tgbn-trade-residual/blob/e715efcb837ad7009716daf1db7194f51ec90016/REPORT.md), [Code](https://github.com/Arnav66692/thgl-github-activity) | December 16th, 2026 |
+|  2  |  **ClockRace (Hypersleep) [per-timestamp]**  | 0.847 ± 0.001 | 0.756 ± 0.001 |[Tero Keski-Valkama (Hypersleep)](mailto:tero.keski-valkama@hypersleep.ai) | [Paper](https://arxiv.org/abs/2611.35910), [Code](https://github.com/Hypersleep-ai/clockrace-tgb) | December 16th, 2026 |
+|  3  |  **EdgeBank(unlimited)**  |   0.413 | 0.403 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
+|  4  |  **EdgeBank(tw)**  |  0.374 | 0.355 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
 
 
 
@@ -79,8 +83,9 @@ The **bold** method name indicates that the implementation is **official** (by t
 
 | Rank  | Method | Test MRR | Validation MRR | Contact | References | Date 
 |:----:|:-----:|:------:|:-----:|:-----:|:-----:|-----:|
-|  1  |  **EdgeBank(unlimited)**  |   0.456 | 0.430 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
-|  2  |  **EdgeBank(tw)**  |  0.245 | 0.248 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
+|  1  |  **ClockRace (Hypersleep) [per-timestamp]**  | 0.916 ± 0.001 | 0.917 ± 0.001 |[Tero Keski-Valkama (Hypersleep)](mailto:tero.keski-valkama@hypersleep.ai) | [Paper](https://arxiv.org/abs/2611.35910), [Code](https://github.com/Hypersleep-ai/clockrace-tgb) | December 16th, 2026 |
+|  2  |  **EdgeBank(unlimited)**  |   0.456 | 0.430 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
+|  3  |  **EdgeBank(tw)**  |  0.245 | 0.248 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
 
 
 
