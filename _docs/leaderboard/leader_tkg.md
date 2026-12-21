@@ -31,9 +31,10 @@ The **bold** method name indicates that the implementation is **official** (by t
 |  6  |  **TLogic**  | 0.595 ± 0.001   | 0.631 ± 0.001 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://cdn.aaai.org/ojs/20330/20330-13-24343-1-2-20220628.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
 |  7  |  **RE-GCN**  | 0.594 ± 0.001   | 0.631 ± 0.001 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://dl.acm.org/doi/10.1145/3404835.3462963), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
 |  8  |  **Recurrency Baseline(default)**  | 0.486 | 0.542 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://arxiv.org/abs/2404.16726), [Code](https://github.com/JuliaGast/TGB2) | Nov. 13th, 2026 |
-|  9  |  **EdgeBank(tw)**  |  0.353 | 0.457 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
-|  10  |  **EdgeBank(unlimited)**  |  0.333 | 0.401 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
-
+|  9  |  **EdgeBank tw (per timestamp)**  |  0.369 | 0.444 | [TGB team](mailto:julia.gastinger@uni-mannheim.de) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/shenyangHuang/TGB/examples) | December 21st, 2026 |
+|  10  |  **EdgeBank(tw)**  |  0.353 | 0.457 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
+|  11  |  **EdgeBank(unlimited)**  |  0.333 | 0.401 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
+|  12  |  **EdgeBank unlimited (per timestamp)**  |  0.332 | 0.399 | [TGB team](mailto:julia.gastinger@uni-mannheim.de) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/shenyangHuang/TGB/examples) | December 21st, 2026 |
 
 
 <a name="tkgl-polecat"/>
@@ -56,7 +57,9 @@ The **bold** method name indicates that the implementation is **official** (by t
 |  7  |  **RE-GCN**  | 0.175 ± 0.002   | 0.191 ± 0.003 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://dl.acm.org/doi/10.1145/3404835.3462963), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
 |  8  |  **Recurrency Baseline(default)**  | 0.167 | 0.170 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://arxiv.org/abs/2404.16726), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
 |  9  |  **EdgeBank(tw)**  |  0.056  | 0.058 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
-|  10  |  **EdgeBank(unlimited)**  |  0.045 | 0.048 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
+|  10  |  **EdgeBank tw (per timestamp)**  |  0.045 | 0.048 | [TGB team](mailto:julia.gastinger@uni-mannheim.de) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/shenyangHuang/TGB/examples) | December 21st, 2026 |
+|  11  |  **EdgeBank(unlimited)**  |  0.045 | 0.048 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
+|  12  |  **EdgeBank unlimited (per timestamp)**  |  0.029 | 0.031 | [TGB team](mailto:julia.gastinger@uni-mannheim.de) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/shenyangHuang/TGB/examples) | December 21st, 2026 |
 
 
 
@@ -80,7 +83,11 @@ The **bold** method name indicates that the implementation is **official** (by t
 |  6  |  **TLogic**  | 0.186 ± 0.001   | 0.287 ± 0.001 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://cdn.aaai.org/ojs/20330/20330-13-24343-1-2-20220628.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
 |  7  |  **RE-GCN**  | 0.182 ± 0.003   | 0.232 ± 0.003 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://dl.acm.org/doi/10.1145/3404835.3462963), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
 |  8  |  **EdgeBank(tw)**  |  0.020  | 0.020 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
-|  9  |  **EdgeBank(unlimited)**  |  0.009 | 0.008 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
+|  9  |  **EdgeBank tw (per timestamp)**  |  0.017 | 0.016 | [TGB team](mailto:julia.gastinger@uni-mannheim.de) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/shenyangHuang/TGB/examples) | December 21st, 2026 |
+|  10  |  **EdgeBank(unlimited)**  |  0.009 | 0.008 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
+|  11  |  **EdgeBank unlimited (per timestamp)**  |  0.008 | 0.009 | [TGB team](mailto:julia.gastinger@uni-mannheim.de) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/shenyangHuang/TGB/examples) | December 21st, 2026 |
+
+
 
 
 
@@ -99,8 +106,11 @@ The **bold** method name indicates that the implementation is **official** (by t
 |:----:|:-----:|:------:|:-----:|:-----:|:-----:|-----:|
 |  1  |  **ClockRace (Hypersleep)**  | 0.671 ± 0.001 | 0.741 ± 0.001 |[Tero Keski-Valkama (Hypersleep)](mailto:tero.keski-valkama@hypersleep.ai) | [Paper](https://arxiv.org/abs/2611.35910), [Code](https://github.com/Hypersleep-ai/clockrace-tgb) | December 16th, 2026 |
 |  2  |  **CountTRuCoLa**  | 0.609 ± 0.001 | 0.708 ± 0.001 | [Julia Gastinger (University of Mannheim)](mailto:julia.gastinger@uni-mannheim.de) | [Paper](https://arxiv.org/pdf/2509.09474), [Code](https://github.com/JuliaGast/counttrucola_submission) | Nov 13th, 2026 |
-|  3  |  **EdgeBank(tw)**  |  0.535  | 0.633 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
-|  4  |  **EdgeBank(unlimited)**  |  0.535 | 0.632 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
+|  3  |  **EdgeBank tw (per timestamp)**  |  0.536 | 0.635 | [TGB team](mailto:julia.gastinger@uni-mannheim.de) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/shenyangHuang/TGB/examples) | December 21st, 2026 |
+|  4  |  **EdgeBank(tw)**  |  0.535  | 0.633 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
+|  5  |  **EdgeBank unlimited (per timestamp)**  |  0.536 | 0.634 | [TGB team](mailto:julia.gastinger@uni-mannheim.de) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/shenyangHuang/TGB/examples) | December 21st, 2026 |
+|  6  |  **EdgeBank(unlimited)**  |  0.535 | 0.632 | [TGB team](mailto:shenyang.huang@mail.mcgill.ca) | [Paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/d49042a5d49818711c401d34172f9900-Paper-Datasets_and_Benchmarks.pdf), [Code](https://github.com/JuliaGast/TGB2) | June 11th, 2024 |
+
 
 
 
